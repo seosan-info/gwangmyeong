@@ -1,6 +1,6 @@
 # gwangmyeong
 
-광명시 생활정보 — https://seosan-info.github.io/gwangmyeong/
+광명시 생활정보 — https://today-local.com/gwangmyeong/
 
 - 병의원·약국 / 마트·편의 / 운동·체육 / 놀이터·키즈 / 아이 나들이 / 축제·공연 / 내주변할인 / 버스노선표 / 오늘특가 9개 탭
 - 병의원·약국: 광명시 631곳 (건강보험심사평가원 전국 병의원·약국 현황 2026.9 + 카카오맵 영업시간 교차확인, 2026-12-12)
